@@ -1,0 +1,23 @@
+# Java compiled files
+*.class
+out/
+bin/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# Personal generated data
+data/tasks.dat
+data/tasks_backup.dat
+
+# Logs
+logs/*.log
